@@ -9,6 +9,12 @@
     "Gove Allen",
     "Mattia Allen"
   ],
+  "authorBios": {
+    "Gove Allen": {
+      "photo": "gove-allen.jpg",
+      "bio": "Gove Allen is Professor Emeritus of Information Systems at Brigham Young University's Marriott School of Business, where his teaching centered on databases and data modeling. He earned bachelor's and master's degrees in accountancy from BYU and a PhD from the University of Minnesota, and taught at Tulane University before coming to BYU. Before his academic career he founded a corporate training company that taught server and database administration. His research on conceptual modeling, database queries and learning analytics has appeared in *MIS Quarterly* and *Information Systems Research*. Outside the classroom he is a student of colonial American history and has served as president of the Colonial Heritage Foundation, which sponsors the largest living-history celebration of the nation's founding outside the original 13 colonies—the Colonial Heritage Festival."
+    }
+  },
   "chapterLabel": "Lesson",
   "pagesProjectName": "book-js",
   "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
